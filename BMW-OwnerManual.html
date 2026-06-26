@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW 3-Series Maintenance Manual</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            display: flex;
+            color: #333;
+        }
+        /* Sidebar Navigation */
+        nav {
+            width: 250px;
+            background-color: #1c1c1c;
+            color: white;
+            height: 100vh;
+            position: fixed;
+            padding-top: 20px;
+        }
+        nav h2 {
+            text-align: center;
+            color: #0066cc;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        nav ul li a {
+            display: block;
+            color: #ccc;
+            padding: 10px 20px;
+            text-decoration: none;
+            cursor: pointer;
+        }
+        nav ul li a:hover, nav ul li a.active {
+            background-color: #333;
+            color: #0066cc;
+            font-weight: bold;
+        }
+        /* Main Content Area */
+        main {
+            margin-left: 270px;
+            padding: 20px;
+            max-width: 800px;
+            width: 100%;
+        }
+        h1 {
+            color: #0066cc;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #444;
+            margin-top: 30px;
+        }
+        /* Dynamic Content Toggle Class */
+        .content-section {
+            display: none; /* Hidden by default */
+            background: #f9f9f9;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid #0066cc;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+        .content-section.active {
+            display: block; /* Shown only when active class is added */
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        .warning {
+            background-color: #fff3cd;
+            border: 1px solid #ffeeba;
+            color: #856404;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+        /* Smooth fade-in animation for switching pages */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h2>BMW Manual</h2>
+        <ul>
+            <li><a class="nav-link active" data-target="overview">Overview</a></li>
+            <li><a class="nav-link" data-target="e30">E30 (316i)</a></li>
+            <li><a class="nav-link" data-target="e36">E36 (316i)</a></li>
+            <li><a class="nav-link" data-target="e46">E46 (320i)</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="overview" class="content-section active">
+            <h1>3-Series Basic Maintenance Manual</h1>
+            <p>Welcome to BWYN's digital owner's manual. Click on the sidebar links to navigate between the entry-level 3-Series models.</p>
+            <div class="warning">
+                <strong>WARNING:</strong> Always use proper jack stands before working underneath any vehicle.
+                <p><strong>Tip:</strong> You may remove the wheels and place them under the car for added insurance.</p>
+            </div>
+        </section>
+
+        <section id="e30" class="content-section">
+            <h2>BMW E30 (316i) — M40 Engine</h2>
+            <p><strong>Production Era:</strong> Late 1987–1991</p>
+            <h3>Oil Change Procedure</h3>
+            <ul>
+                <li><strong>Oil Capacity:</strong> 4.0 Liters (4.2 qts) with filter</li>
+                <li><strong>Recommended Weight:</strong> 10W-40 or 15W-50</li>
+                <li><strong>Steps:</strong>
+                    <ol>
+                        <li>Warm up the engine briefly, then shut it off.</li>
+                        <li>Locate the 17mm drain plug on the oil pan and drain fluid.</li>
+                        <li>Replace the oil filter canister element on the block.</li>
+                        <li>Reinstall the drain plug with a new crush washer.</li>
+                        <li>Fill with 4.0L of fresh oil.</li>
+                    </ol>
+                </li>
+            </ul>
+        </section>
+
+        <section id="e36" class="content-section">
+            <h2>BMW E36 (316i) — M43 Engine</h2>
+            <p><strong>Production Era:</strong> 1993–1999</p>
+            <h3>Spark Plug Replacement</h3>
+            <table>
+                <tr><th>Specification</th><th>Value</th></tr>
+                <tr><td>Spark Plug Type</td><td>NGK BKR6EK</td></tr>
+                <tr><td>Torque Spec</td><td>25 Nm (18 ft-lb)</td></tr>
+                <tr><td>Quantity</td><td>4 Plugs</td></tr>
+            </table>
+            <p><strong>Steps:</strong> Remove plastic cover, pull wires carefully by the boots, use a 16mm spark plug socket to swap, and torque to spec.</p>
+            <p><strong>Where to buy parts:</strong> Order online through <strong>E36Garage.PH</strong>, or <strong>E36 Philippines FB page</strong> for surplus parts.</p>
+        </section>
+
+        <section id="e46" class="content-section">
+            <h2>BMW E46 (320i) — M54 Engine</h2>
+            <p><strong>Production Era:</strong> 2001–2005 (2.2L Inline-6)</p>
+            <h3>Coolant Flush & Bleeding</h3>
+            <div class="warning">
+                <strong>Warning:</strong> Never open the cooling system while <strong>hot.</strong> The system is pressurized, wait 30 minutes before proceeding.
+            </div>
+            <ul>
+                <li><strong>Coolant Type:</strong> BMW Blue / Distilled Water (50/50 mix) <strong>or</strong> Prestone Prediluted Coolant.</li>
+                <li><strong>Bleeding Procedure:</strong>
+                    <ol>
+                        <li>Turn ignition to ON (Position 2), set heater to max temp, fan to low.</li>
+                        <li>Remove expansion tank cap and open plastic bleed screw.</li>
+                        <li>Pour coolant until bubble-free fluid escapes the bleed screw.</li>
+                        <li>Tighten screw, cap it, and bring to temp.</li>
+                    </ol>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <script>
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function() {
+                
+                document.querySelectorAll('.nav-link').forEach(item => item.classList.remove('active'));
+                
+                this.classList.add('active');
+                
+                document.querySelectorAll('.content-section').forEach(section => section.classList.remove('active'));
+                
+                const targetId = this.getAttribute('data-target');
+                document.getElementById(targetId).classList.add('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
